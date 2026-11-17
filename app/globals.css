@@ -1,26 +1,78 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --font-sans: var(--font-nunito);
+  --font-display: var(--font-fredoka);
+
+  --color-cream: #f6ecdf;
+  --color-paper: #fffdf9;
+  --color-line: #ece0d0;
+
+  --color-coral-light: #f8c3a8;
+  --color-coral: #f2937a;
+  --color-coral-top: #f4977e;
+  --color-coral-bottom: #ee8164;
+
+  --color-peach: #fbe3d8;
+  --color-brick: #d9583c;
+  --color-ink: #3f362e;
+  --color-body: #4a4038;
+  --color-muted: #a89a8b;
+  --color-muted-strong: #94887b;
+  --color-nav: #6e6359;
+  --color-label: #8a7c6d;
+
+  --color-divider: #e7dac8;
+  --color-divider-soft: #f0e6d8;
+  --color-scrollbar: #e4d6c4;
+
+  --color-like: #e0654a;
+  --color-edit: #c5503a;
+
+  --color-photo-bg: #f4ece1;
+  --color-photo-border: #dbcdba;
+  --color-photo-text: #b0a290;
+
+  --color-avatar-blue: #a9d9e8;
+  --color-avatar-blue-ink: #1f7a93;
+  --color-avatar-lilac: #ccd8f4;
+  --color-avatar-lilac-ink: #4e72c8;
+
+  --color-badge-achievement: #cfebd8;
+  --color-badge-achievement-ink: #3e9b6c;
+  --color-badge-activity: #c7e7f1;
+  --color-badge-activity-ink: #2e89a6;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html,
+body {
+  margin: 0;
+  padding: 0;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-scrollbar);
+  border-radius: 8px;
+  border: 3px solid transparent;
+  background-clip: content-box;
 }
