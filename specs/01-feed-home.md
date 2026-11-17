@@ -1,6 +1,6 @@
 # SPEC 01 — Home del feed de OpenDayCare
 
-> **Status:** Aprobado
+> **Status:** Implementado
 > **Depends on:** Ninguna
 > **Date:** 2026-11-17
 > **Objective:** Implementar la maqueta del feed como home (`/`) con apariencia idéntica en escritorio y navegación responsiva, usando datos mock y sin base de datos ni autenticación.
