@@ -56,3 +56,7 @@ No hay runner de tests configurado: no inventes `npm test`.
 
 - Se usará la skill @spec para crear las especificaciones.
 - Se usará la skill @speac-impl para hacer las implementaciones de las especificaciones.
+
+## Reglas de código
+
+- Usar código limpio, nombres, funciones, variables, etcétera en inglés.
