@@ -104,19 +104,19 @@ Convenciones:
 
 ## Acceptance criteria
 
-- [ ] `npm run build` termina sin errores.
-- [ ] `npx tsc --noEmit` termina sin errores.
-- [ ] Al abrir `/` a 1440×900 no aparece el scaffold de `create-next-app`.
-- [ ] La vista a 1440×900 muestra sidebar de 248px, columna central de 760px, saludo, composer y 3 publicaciones.
-- [ ] La captura `.playwright-mcp/feed-desktop.png` coincide con el mockup en paleta, tipografías Fredoka/Nunito, radios y espaciados.
-- [ ] Los colores del mockup están como tokens `@theme` en `app/globals.css`, no como valores arbitrarios repetidos.
-- [ ] No queda ninguna referencia a Geist ni a `prefers-color-scheme` bajo `app/`.
-- [ ] A 390×844 el sidebar está oculto, existe un botón hamburguesa y el drawer se abre y se cierra al elegir un ítem.
-- [ ] La captura `.playwright-mcp/feed-mobile.png` no muestra desbordamiento horizontal.
-- [ ] Los literales de `IconKey` y `PostKind` están en inglés y no aparecen en el texto renderizado.
-- [ ] Todos los enlaces usan `href="#"`; ninguno apunta a un archivo `.dc.html`.
-- [ ] El texto visible coincide literalmente con el mockup, incluidos «12 niños · martes 17 jun» y los contadores 3/5/8 y 1/2/0.
-- [ ] No se creó ninguna carpeta `data/` y no se agregaron dependencias npm.
+- [x] `npm run build` termina sin errores.
+- [x] `npx tsc --noEmit` termina sin errores.
+- [x] Al abrir `/` a 1440×900 no aparece el scaffold de `create-next-app`.
+- [x] La vista a 1440×900 muestra sidebar de 248px, columna central de 760px, saludo, composer y 3 publicaciones.
+- [x] La captura `.playwright-mcp/feed-desktop.png` coincide con el mockup en paleta, tipografías Fredoka/Nunito, radios y espaciados.
+- [x] Los colores del mockup están como tokens `@theme` en `app/globals.css`, no como valores arbitrarios repetidos.
+- [x] No queda ninguna referencia a Geist ni a `prefers-color-scheme` bajo `app/`.
+- [x] A 390×844 el sidebar está oculto, existe un botón hamburguesa y el drawer se abre y se cierra al elegir un ítem.
+- [x] La captura `.playwright-mcp/feed-mobile.png` no muestra desbordamiento horizontal.
+- [x] Los literales de `IconKey` y `PostKind` están en inglés y no aparecen en el texto renderizado.
+- [x] Todos los enlaces usan `href="#"`; ninguno apunta a un archivo `.dc.html`.
+- [x] El texto visible coincide literalmente con el mockup, incluidos «12 niños · martes 17 jun» y los contadores 3/5/8 y 1/2/0.
+- [x] No se creó ninguna carpeta `data/` y no se agregaron dependencias npm.
 
 ## Decisions
 
