@@ -56,6 +56,8 @@ No hay runner de tests configurado: no inventes `npm test`.
 
 - Se usará la skill @spec para crear las especificaciones.
 - Se usará la skill @speac-impl para hacer las implementaciones de las especificaciones.
+- El agente `@spec-verifier` (`.opencode/agents/spec-verifier.md`) verifica, corrige y marca los checks de `## Acceptance criteria` de una spec con evidencia real: `npm run build`, `npx tsc --noEmit`, Context7/ docs offline de Next y capturas Playwright en `.playwright-mcp/`. Se invoca con `@spec-verifier <spec>`, por ejemplo `@spec-verifier specs/01-feed-home.md`.
+- El comando `verify spec` ejecuta esa misma verificación: `verify spec <ruta-o-número>` (p. ej. `verify spec 01`). Si no se indica una spec, se elige la más reciente de `specs/*.md` y se dice cuál. El flujo corre los comandos y el MCP de las trampas anteriores, corrige lo subsanable sin cambiar el alcance, marca `- [x]` solo lo verificado e informa con una tabla criterio / PASS-FAIL / evidencia.
 
 ## Reglas de código
 
